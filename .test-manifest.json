@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "generated_utc": "2026-12-01T19:25Z",
+  "verdict": "tests",
+  "tests": {
+    "tests/test_pack_schema.py": "unreviewed",
+    "tests/test_relay_scripts.py": "unreviewed",
+    "tools/test_manifest_gate.py": "unreviewed"
+  }
+}
